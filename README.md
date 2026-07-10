@@ -2,6 +2,14 @@
 
 AI video generators eliminate expensive production crews, reduce video creation time by 85-90% from days to minutes, and enable marketers to produce professional content at $0.50-2 per video versus $500-2000 for traditional freelance production. Content creators and marketers face mounting pressure creating engaging video content without filming equipment, editing expertise, or production budgets while competing for attention across YouTube, TikTok, Instagram, and LinkedIn. This ranking evaluates 12 leading AI video platforms based on automation capabilities, output quality, template variety, and proven conversion performance for businesses scaling video marketing strategies.
 
+## **[ImagineClip](https://imagineclip.com)**
+
+Freemium AI video generator for avatar clips, stylized scenes, and social-ready videos from prompts, images, and effects.
+
+**Official Website:** [imagineclip.com](https://imagineclip.com)
+
+**Ideal For:** Creators and marketers who need fast avatar clips, stylized scenes, and short-form social videos.
+
 ## **[Pictory](https://pictory.ai)**
 
 Content-driven AI video generator transforming text, blog posts, and scripts into engaging faceless videos through automatic stock footage selection, AI voiceovers, and smart scene assembly starting at $19/month for 30 videos.
