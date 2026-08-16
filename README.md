@@ -19,6 +19,16 @@ Content-driven AI video generator transforming text, blog posts, and scripts int
 
 **Getting Started:** 14-day free trial on all plans; intuitive interface enables first video creation within 30 minutes using blog URL or script input
 
+## **[videos.social](https://videos.social/?utm_source=lgzur843-ai-video-tools&utm_medium=directory&utm_campaign=listing-wave-d)**
+Turn blogs, PDFs, and prompts into editable faceless videos.
+
+videos.social is for content marketers and social short-form: paste a blog, PDF, or prompt and get an editable script, storyboard, and voiceover instead of a locked one-shot regenerate.
+
+- **Best for:** creators and marketing teams who need long-form to short video without a reshoot.
+- **Start:** free first render; credit packs from $10; 1 credit = 1 render.
+
+One export is enough to judge the cut before buying.
+
 ## **[Synthesia](https://synthesia.io)**
 
 Industry-leading AI avatar video platform featuring 240+ photorealistic AI presenters in 140+ languages, enabling businesses to create professional training and presentation videos with lifelike digital humans without cameras or actors.
